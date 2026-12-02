@@ -1,11 +1,6 @@
 # Tailwind-Project-Estateflow
 
 
-# Tailwind-Project-Edubridge
-
-
-# TAILWIND CSS — FULL WEBSITE CLASSWORK
-
 ## General Instructions for the Project
 
 You are required to build a complete, professional-looking website using **HTML5 and Tailwind CSS v4**.
